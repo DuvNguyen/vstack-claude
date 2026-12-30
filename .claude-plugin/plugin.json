@@ -1,0 +1,7 @@
+{
+  "name": "vstack",
+  "description": "Lean engineering skills for Claude Code. Learned from pstack by poteto (Lauren Tan) and modified for Claude to use fewer tokens.",
+  "author": { "name": "DuvNguyen" },
+  "repository": "https://github.com/DuvNguyen/vstack-claude",
+  "license": "MIT"
+}

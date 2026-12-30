@@ -1,0 +1,12 @@
+{
+  "name": "vstack-claude",
+  "description": "Lean engineering skills for Claude Code, adapted from pstack.",
+  "owner": { "name": "DuvNguyen" },
+  "plugins": [
+    {
+      "name": "vstack",
+      "source": "./",
+      "description": "Lean engineering skills for Claude Code, adapted from pstack by poteto (Lauren Tan)."
+    }
+  ]
+}

@@ -12,10 +12,19 @@ All three run only when you type the command.
 
 ## Install
 
+As a plugin, inside Claude Code:
+
+    /plugin marketplace add DuvNguyen/vstack-claude
+    /plugin install vstack@vstack-claude
+
+Plugin commands carry a prefix: `/vstack:how`, `/vstack:blast-radius`, `/vstack:create-verification-skill`.
+
+Or copy the files, which gives the commands without the prefix:
+
     ./install.sh                     # every project on this machine
     ./install.sh /path/to/project    # one project
 
-Existing skills are not overwritten.
+`install.sh` does not overwrite existing skills. Use one method, not both.
 
 ## Changes from upstream
 
